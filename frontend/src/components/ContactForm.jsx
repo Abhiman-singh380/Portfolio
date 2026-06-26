@@ -39,7 +39,7 @@ const ContactForm = () => {
     }
 
     try {
-      const backendUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/contact';
+      const backendUrl = import.meta.env.VITE_API_URL || 'https://portfolio-hh7j.onrender.com/api/contact';
       
       const response = await fetch(backendUrl, {
         method: 'POST',
